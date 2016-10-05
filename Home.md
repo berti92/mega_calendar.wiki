@@ -1,1 +1,5 @@
-Welcome to the mega_calendar wiki!
+# WIKI
+
+Hello everyone,
+
+thank you for using MegaCalendar.
