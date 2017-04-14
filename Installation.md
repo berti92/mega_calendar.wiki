@@ -24,3 +24,5 @@ Now restart your redmine and you can configure the plugin in the admin settings 
 To start redmine under apache2/passenger, please execute the following commands <br>
 <code>cd /srv/redmine</code><br>
 <code>touch tmp/restart.txt</code>
+
+If the installation fails on Bitnami, then please try the workaround from the [FAQ](https://github.com/berti92/mega_calendar/wiki/FAQ).
