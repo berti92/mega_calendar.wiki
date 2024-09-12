@@ -16,3 +16,5 @@ With mega_calendar, you can set up a sync which adds all the calendar entries to
 * Tick on "This location doesn't require credentials"
 * "Find Calendars"
 * Now there should be an "export" calendar found, click on "Subscribe" and you are done.
+
+> It should be not only work with thunderbird. The upper tutorial sets up a ical sync. So maybe you could use it in other applications, too.
